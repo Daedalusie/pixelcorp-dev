@@ -4,7 +4,9 @@ const DEFAULT_PROGRESS = {
     "1_0": true,
     "2_0": true,
     "2_1": true,
-    "0_2": true
+    "0_2": true,
+    "1_1": true,
+    "1_2": true
 };
 const ROADMAP_DATA = [
     { title: "Этап 1. Фундамент игры и База данных", range: "0% → 10%", tasks: [
