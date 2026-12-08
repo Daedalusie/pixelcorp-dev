@@ -8,8 +8,11 @@ const DEFAULT_PROGRESS = {
     "1_1": true,
     "1_2": true,
     "2_2": true,
-    "3_0": true
+    "3_0": true,
+    "3_1": true,
+    "3_2": true
 };
+
 const ROADMAP_DATA = [
     { title: "Этап 1. Фундамент игры и База данных", range: "0% → 10%", tasks: [
         "Запуск и настройка игрового сервера",
