@@ -13,7 +13,10 @@ const DEFAULT_PROGRESS = {
     "3_2": true,
     "4_0": true,
     "4_1": true,
-    "4_2": true
+    "4_2": true,
+    "5_0": true,
+    "5_1": true,
+    "5_2": true
 };
 
 const ROADMAP_DATA = [
